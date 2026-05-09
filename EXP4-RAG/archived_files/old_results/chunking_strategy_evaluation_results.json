@@ -1,0 +1,40 @@
+{
+  "evaluation_type": "分块策略探索",
+  "max_questions": 100,
+  "results": [
+    {
+      "label": "256/64 (基准)",
+      "work_dir": "./simple_batch_index_256_64",
+      "total": 100,
+      "correct": 0,
+      "retrieved": 100,
+      "relevant": 122,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "512/64 (大分块)",
+      "work_dir": "./simple_batch_index_512_64",
+      "total": 100,
+      "correct": 0,
+      "retrieved": 110,
+      "relevant": 122,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "128/32 (小分块)",
+      "work_dir": "./simple_batch_index_128_32",
+      "total": 100,
+      "correct": 0,
+      "retrieved": 102,
+      "relevant": 122,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  ],
+  "best_config": "256/64 (基准)"
+}

@@ -1,0 +1,8 @@
+{
+  "chunk_size": 512,
+  "chunk_overlap": 64,
+  "embedding_dim": 1024,
+  "total_chunks": 2911,
+  "index_size_mb": 11.785087585449219,
+  "build_time": 1751567689.3335333
+}

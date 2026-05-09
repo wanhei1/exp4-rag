@@ -1,0 +1,68 @@
+{
+  "size_128": {
+    "chunk_size": 128,
+    "overlap": 64,
+    "total_chunks": 6822,
+    "avg_chunk_length": 142.00586338317208,
+    "processing_time": 0.0200040340423584,
+    "chunks_per_paragraph": 3.6638023630504835
+  },
+  "size_256": {
+    "chunk_size": 256,
+    "overlap": 64,
+    "total_chunks": 5223,
+    "avg_chunk_length": 218.36032931265555,
+    "processing_time": 0.021999359130859375,
+    "chunks_per_paragraph": 2.805048335123523
+  },
+  "size_512": {
+    "chunk_size": 512,
+    "overlap": 64,
+    "total_chunks": 2911,
+    "avg_chunk_length": 358.05255925798696,
+    "processing_time": 0.02399921417236328,
+    "chunks_per_paragraph": 1.5633727175080558
+  },
+  "size_1024": {
+    "chunk_size": 1024,
+    "overlap": 64,
+    "total_chunks": 1970,
+    "avg_chunk_length": 454.5467005076142,
+    "processing_time": 0.020997047424316406,
+    "chunks_per_paragraph": 1.0580021482277122
+  },
+  "overlap_0": {
+    "chunk_size": 256,
+    "overlap_ratio": 0,
+    "overlap_chars": 0,
+    "total_chunks": 5165,
+    "redundancy_ratio": 0.26168723081438106,
+    "processing_time": 0.0240633487701416,
+    "chunks_per_paragraph": 2.7738990332975297
+  },
+  "overlap_0.25": {
+    "chunk_size": 256,
+    "overlap_ratio": 0.25,
+    "overlap_chars": 64,
+    "total_chunks": 5223,
+    "redundancy_ratio": 0.2923130615292746,
+    "processing_time": 0.020064115524291992,
+    "chunks_per_paragraph": 2.805048335123523
+  },
+  "overlap_0.5": {
+    "chunk_size": 256,
+    "overlap_ratio": 0.5,
+    "overlap_chars": 128,
+    "total_chunks": 5269,
+    "redundancy_ratio": 0.3223224777144618,
+    "processing_time": 0.02199697494506836,
+    "chunks_per_paragraph": 2.829752953813104
+  },
+  "semantic": {
+    "method": "semantic",
+    "total_chunks": 4133,
+    "avg_chunk_length": 211.2985724655214,
+    "processing_time": 0.018001079559326172,
+    "chunks_per_paragraph": 2.219656283566058
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "total_questions": 10,
+  "answerable_questions": 5,
+  "correct_answers": 0,
+  "accuracy": 0.0,
+  "details": [
+    {
+      "question_id": 4,
+      "question": "Where do Greyhound buses leave from in the city where Arna Selznick's employer is headquartered?",
+      "gold_answer": "Toronto Coach Terminal",
+      "extracted_answer": "无法确定",
+      "is_correct": false,
+      "answerable": true
+    },
+    {
+      "question_id": 5,
+      "question": "Which county does Lloyd Dane's birthplace belong to?",
+      "gold_answer": "Miller County",
+      "extracted_answer": "无法确定Lloyd Dane的出生地属于哪个县，因为提供的文档中没有相关信息。",
+      "is_correct": false,
+      "answerable": true
+    },
+    {
+      "question_id": 6,
+      "question": "Who wrote \"Turn Me On\" by performer of \"Happy Pills\"?",
+      "gold_answer": "John D. Loudermilk",
+      "extracted_answer": "无法确定",
+      "is_correct": false,
+      "answerable": true
+    },
+    {
+      "question_id": 7,
+      "question": "Who did the screenwriter for Good Will Hunting play in Dazed and Confused?",
+      "gold_answer": "Fred O'Bannion",
+      "extracted_answer": "无法确定",
+      "is_correct": false,
+      "answerable": true
+    },
+    {
+      "question_id": 8,
+      "question": "What is the seat of the county sharing a border with the county in which J. P. Hayes was born?",
+      "gold_answer": "Green Bay",
+      "extracted_answer": "无法确定",
+      "is_correct": false,
+      "answerable": true
+    }
+  ]
+}

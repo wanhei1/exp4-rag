@@ -1,0 +1,8 @@
+{
+  "total_texts": 1862,
+  "processed_texts": 0,
+  "total_chunks": 5223,
+  "processed_chunks": 5223,
+  "embeddings_computed": 5223,
+  "index_built": true
+}
